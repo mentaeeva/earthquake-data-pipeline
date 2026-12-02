@@ -1,0 +1,9 @@
+{
+  "start_time": "2025-08-23",
+  "end_time": "2025-12-01",
+  "min_latitude": 24,
+  "max_latitude": 50,
+  "min_longitude": -125,
+  "max_longitude": -66,
+  "min_magnitude": null
+}
